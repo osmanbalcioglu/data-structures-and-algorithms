@@ -1,0 +1,5 @@
+https://www.w3schools.com/dsa/dsa_theory_mst_minspantree.php
+
+https://www.w3schools.com/dsa/dsa_algo_mst_prim.php
+
+https://www.w3schools.com/dsa/dsa_algo_mst_kruskal.php
